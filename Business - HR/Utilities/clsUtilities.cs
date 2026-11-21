@@ -16,6 +16,7 @@ namespace Business___HR.Utilities
         public int CodeError { get; }
         public BusinessException(int CodeError, string Message) : base(Message) => this.CodeError = CodeError;
 
+
     }
 
     internal class clsUtilities

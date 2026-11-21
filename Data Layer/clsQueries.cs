@@ -96,5 +96,11 @@ namespace Data_Layer
 
         }
 
+        public class clsQVacation
+        {
+
+            public static string AddVacation = "AddVacation";
+        }
+
     }
 }

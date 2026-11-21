@@ -204,17 +204,9 @@ namespace Data_Layer
 
         public static int? Inserting_Execute(SqlCommand command)
         {
-            int? ID = null;
-            try
-            {
-                ID = Convert.ToInt32(command.ExecuteScalar());
-            }
-            catch (Exception ex)
-            {
-                Console.WriteLine(ex.Message);
-            }
 
-            return ID;
+            return Convert.ToInt32(command.ExecuteScalar());
+
         }
 
 

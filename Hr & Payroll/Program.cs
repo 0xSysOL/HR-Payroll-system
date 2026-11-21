@@ -337,18 +337,23 @@ namespace Hr___Payroll
         {
             Models.Entities.MVacation vacation = new MVacation();
 
-            vacation.BeginDate = Convert.ToDateTime("2028/2/3");
-            vacation.EndDate = Convert.ToDateTime("2028/2/6");
+            vacation.BeginDate = Convert.ToDateTime("2026/12/6");
+            vacation.EndDate = Convert.ToDateTime("2026/12/7");
             vacation.VacationReason = "Test";
             vacation.ApplicationID = 1;
-            vacation.VacationTypeID = 1;
+            vacation.VacationTypeID = 2;
 
 
             clsVacation_BL clsVacation = new clsVacation_BL(vacation);
-
-            clsVacation.Add();
-
-
+            try
+            {
+                clsVacation.Add();
+            }catch(Exception e)
+            {
+                Console.WriteLine(e.Message);
+                return;
+            }
+            Console.WriteLine("ID: " + clsVacation.ID);
         }
 
         static Stopwatch t1 = Stopwatch.StartNew();
@@ -368,7 +373,7 @@ namespace Hr___Payroll
         }
         static async Task Main(string[] args)
         {
-            //TestVacation(); In Queue
+            //TestVacation(); 
             //TestCountryClass();
             //TestDepartment();
             //TestPeople();
@@ -396,7 +401,7 @@ namespace Hr___Payroll
             //  });
 
             //Console.ReadLine();
-                
+
             //MErrorInformation e2 = new MErrorInformation(new Exception());
 
             //e2.ErrorID = 2;
@@ -409,7 +414,7 @@ namespace Hr___Payroll
             //});
 
 
-          
+
 
 
             //ConcurrentDictionary<int, double> keyValuePairs = new ConcurrentDictionary<int, double>();
@@ -428,7 +433,7 @@ namespace Hr___Payroll
 
 
             //Console.WriteLine(keyValuePairs.Average(n => n.Value));
-     
+
 
         }
 
