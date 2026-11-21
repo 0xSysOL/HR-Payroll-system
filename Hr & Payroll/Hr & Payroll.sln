@@ -15,6 +15,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Models", "..\Models\Models.
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Setting - Project Client - WS Server", "..\..\..\..\..\Setting - HR Client - WS Server\Setting - HR Client - WS Server\Setting - HR Client - WS Server\Setting - Project Client - WS Server.csproj", "{5011066A-90A3-AF98-87DD-B5857276E14E}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Api Layer", "..\Api Layer\Api Layer.csproj", "{025C2999-9064-420A-823D-413C8B60EF3D}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -45,6 +47,10 @@ Global
 		{5011066A-90A3-AF98-87DD-B5857276E14E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{5011066A-90A3-AF98-87DD-B5857276E14E}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{5011066A-90A3-AF98-87DD-B5857276E14E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{025C2999-9064-420A-823D-413C8B60EF3D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{025C2999-9064-420A-823D-413C8B60EF3D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{025C2999-9064-420A-823D-413C8B60EF3D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{025C2999-9064-420A-823D-413C8B60EF3D}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
