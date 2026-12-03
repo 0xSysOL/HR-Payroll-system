@@ -95,6 +95,12 @@ namespace Data_Layer
             public static string IsFinancialDateExists = "IsFinancialDateExists";
 
         }
+        public class clsQMonthlyPayroll
+        {
+
+            public static string GetMonthlyPayroll = "GetMonthlyPayroll";
+
+        }
 
         public class clsQVacation
         {

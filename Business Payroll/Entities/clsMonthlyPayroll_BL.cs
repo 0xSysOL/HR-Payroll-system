@@ -1,29 +1,23 @@
 ﻿using Data_Layer.Entities;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+using static Models.DTOs.clsDTOs_2;
 
 namespace Business_Payroll.Entities
 {
     public class clsMonthlyPayroll_BL
     {
-    
-    
-    
 
 
-
-        public static bool IsAllEmployeesInsertedForCurrentDate(DateTime FinancialDate)
+        public static List<MMonthly_Payroll_DTO2> GetMonthlyPayroll(int PageNumber, int RowPerPage)
         {
 
-
-
-            return clsMonthlyPayroll_DL.IsAllEmployeesInsertedForCurrentDate(FinancialDate);
+            return clsMonthlyPayroll_DL.GetMonthlyPayroll(PageNumber, RowPerPage);
 
         }
-    
+
+
+
+
+
     }
 
 

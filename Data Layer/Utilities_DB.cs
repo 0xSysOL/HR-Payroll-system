@@ -1,6 +1,6 @@
 ﻿using Data_Layer.Configuration;
 using Microsoft.Data.SqlClient;
-using Models.Entities;
+using Models.DTOs;
 using System.Collections.Concurrent;
 using System.Data;
 using System.Reflection;
@@ -385,33 +385,26 @@ namespace Data_Layer
         {
 
             List<T> Data = new List<T>();
-            try
-            {
 
-                for (int i = 0; i < Rows.Count; i++)
+
+            for (int i = 0; i < Rows.Count; i++)
+            {
+                T Class = Activator.CreateInstance<T>();
+
+                foreach (var item in properties)
                 {
-                    T Class = Activator.CreateInstance<T>();
+                    var ColumnAttribute = item.GetCustomAttribute<DbColumnAttribute>();
 
-                    foreach (var item in properties)
-                    {
-                        var ColumnAttribute = item.GetCustomAttribute<DbColumnAttribute>();
+                    Dictionary<string, object> pairs = Rows[i];
+                    if (ColumnAttribute != null && pairs.TryGetValue(ColumnAttribute.ColumnName, out var value))
+                        item.SetValue(Class, value != DBNull.Value ? value : null);
+                    else
+                        item.SetValue(Class, null);
 
-                        Dictionary<string, object> pairs = Rows[i];
-                        if (ColumnAttribute != null && pairs.TryGetValue(ColumnAttribute.ColumnName, out var value))
-                            item.SetValue(Class, value != DBNull.Value ? value : null);
-                        else
-                            item.SetValue(Class, null);
-
-                    }
-                    Data.Add(Class);
                 }
+                Data.Add(Class);
+            }
 
-            }
-            catch (Exception e)
-            {
-                Console.WriteLine(e.Message);
-                return null;
-            }
 
 
             return Data;

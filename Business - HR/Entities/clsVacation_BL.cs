@@ -1,6 +1,6 @@
 ﻿using Business___HR.Utilities;
 using Data_Layer.Entities;
-using Models.Entities;
+using Models.DTOs;
 using static Business___HR.Utilities.clsUtilities;
 namespace Business___HR.Entities
 {

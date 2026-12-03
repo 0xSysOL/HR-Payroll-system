@@ -1,5 +1,5 @@
 ﻿using Data_Layer.Entities;
-using Models.Entities;
+using Models.DTOs;
 using Models.Enums;
 using System.Data;
 using static Models.Enums.M_Enums;

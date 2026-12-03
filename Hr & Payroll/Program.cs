@@ -1,7 +1,7 @@
 ﻿using Business___HR.Entities;
 using Business_Payroll.Entities;
 using Models;
-using Models.Entities;
+using Models.DTOs;
 using System.Diagnostics;
 
 namespace Hr___Payroll
@@ -335,7 +335,7 @@ namespace Hr___Payroll
 
         public static void TestVacation()
         {
-            Models.Entities.MVacation vacation = new MVacation();
+            Models.DTOs.MVacation vacation = new MVacation();
 
             vacation.BeginDate = Convert.ToDateTime("2026/12/6");
             vacation.EndDate = Convert.ToDateTime("2026/12/7");

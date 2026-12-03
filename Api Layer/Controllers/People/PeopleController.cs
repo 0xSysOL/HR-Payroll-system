@@ -1,7 +1,7 @@
 ﻿using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
-namespace Api_Layer.Controllers
+namespace Api_Layer.Controllers.People
 {
     [Route("api/[controller]")]
     [ApiController]

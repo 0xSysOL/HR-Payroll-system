@@ -1,6 +1,6 @@
 ﻿using Business___HR.Validations;
 using Data_Layer.Entities;
-using Models.Entities;
+using Models.DTOs;
 using static Business___HR.Validations.MUserValidations;
 using static Models.Enums.M_eColumnsName;
 using static Models.Enums.M_Enums;

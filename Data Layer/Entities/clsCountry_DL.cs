@@ -6,7 +6,7 @@ using System.Text;
 using System.Threading.Tasks;
 using Data_Layer.Configuration;
 using Microsoft.Data.SqlClient;
-using Models.Entities;
+using Models.DTOs;
 using static Data_Layer.Configuration.clsSetting;
 using static Data_Layer.Utilities_DB;
 using static Data_Layer.clsQueries;

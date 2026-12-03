@@ -1,6 +1,6 @@
 ﻿using Data_Layer.Errore_Catching;
 using Models;
-using Models.Entities;
+using Models.DTOs;
 
 namespace Business___HR.Entities
 {

@@ -1,6 +1,6 @@
 ﻿using Data_Layer.Configuration;
 using Microsoft.Data.SqlClient;
-using Models.Entities;
+using Models.DTOs;
 using System.Data;
 using static Data_Layer.clsQueries;
 using static Data_Layer.clsQueries.clsQVacation;

@@ -1,5 +1,5 @@
 ﻿using Data_Layer.Entities;
-using Models.Entities;
+using Models.DTOs;
 
 namespace Business___HR.Entities
 {

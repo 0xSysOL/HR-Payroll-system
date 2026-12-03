@@ -1,5 +1,5 @@
 ﻿using Microsoft.Data.SqlClient;
-using Models.Entities;
+using Models.DTOs;
 using System.Collections.Concurrent;
 using System.Reflection;
 using System.Xml.Linq;
@@ -14,7 +14,7 @@ namespace Data_Layer.Configuration
 
         public static string GetConnectionString()
         {
-            XDocument document = XDocument.Load("Configuration/App.config");
+            XDocument document = XDocument.Load("C:\\Users\\Mr.x\\Desktop\\Hr & Payroll sys\\Data Layer\\Configuration\\App.config");
 
             string ConnectionString = document.Descendants("Connection_strings").FirstOrDefault()?.Value;
 

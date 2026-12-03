@@ -1,4 +1,4 @@
-﻿namespace Models.Entities
+﻿namespace Models.DTOs
 {
     [AttributeUsage(AttributeTargets.Property | AttributeTargets.Field)]
     public class DbColumnAttribute : Attribute
@@ -8,7 +8,7 @@
         public DbColumnAttribute(string ColumnName)
         {
             this.ColumnName = ColumnName;
-        }
+            }
     }
 
     public class MApplicationLogAction
@@ -181,7 +181,7 @@
         /// 1 = New. 2 = Canceled. 3 = Completed
         /// </summary>
         [DbColumnAttribute("Status")]
-        public byte? Status { get; set; }
+        public  byte? Status { get; set; }
 
         [DbColumnAttribute("ReportID")]
         public int? ReportID { get; set; }
@@ -328,46 +328,6 @@
     }
 
 
-    //public class MErrorInformation
-    //{
 
-    //    [DbColumnAttribute("ErrorID")]
-    //    public int? ErrorID { get; set; }
-
-
-    //    [DbColumnAttribute("Message")]
-    //    public string? Message { get; }
-
-
-    //    [DbColumnAttribute("StackTrace")]
-    //    public string? StackTrace { get; }
-
-    //    [DbColumnAttribute("MethodName")]
-    //    public string? MethodName { get; }
-
-    //    [DbColumnAttribute("ClassName")]
-    //    public string? ClassName { get; }
-
-    //    [DbColumnAttribute("NamespaceName")]
-    //    public string? NamespaceName { get; }
-
-    //    [DbColumnAttribute("UserID")]
-    //    public int? UserID { get; set; }
-
-
-
-
-    //    //public MErrorInformation(Exception ex)
-    //    //{
-    //    //    Message = ex.Message;
-    //    //    StackTrace = ex.StackTrace;
-    //    //    MethodName = ex.TargetSite?.Name;
-    //    //    ClassName = ex.TargetSite?.DeclaringType?.Name;
-    //    //    NamespaceName = ex.TargetSite?.DeclaringType?.Namespace;
-
-    //    //}
-
-
-    //}
 
 }
