@@ -4,13 +4,16 @@
     {
 
         [DTOs.DbColumnAttribute("ColumnName")]
-        string? ColumnName { get; set; }
+       public string? ColumnName { get; set; }
+
+        [DTOs.DbColumn("Value")]
+        public string? Value { get; set; }
 
         [DTOs.DbColumnAttribute("JobTitle")]
-        string? JobTitle { get; set; }
+        public string? JobTitle { get; set; }
 
         [DTOs.DbColumnAttribute("Status")]
-        byte? Status { get; set; }
+        public string? Status { get; set; }
 
     }
 

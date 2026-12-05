@@ -5,6 +5,9 @@
     public class clsDTOs_2
     {
 
+        /// <summary>
+        /// Dont Use It i Didn't Check
+        /// </summary>
         public class MMonthly_Payroll_DTO2
         {
             [DbColumnAttribute("MPayrollID")]
@@ -41,6 +44,9 @@
 
         }
 
+
+
+
         /// <summary>
         /// Employees Directory
         /// </summary>
@@ -50,29 +56,29 @@
             /// FullName
             /// </summary>
             [DTOs.DbColumnAttribute("FullName")]
-            string FullName { get; set; }
+            public string FullName { get; set; }
 
             [DTOs.DbColumnAttribute("NationalNo")]
-            string NationalNo { get; set; }
+            public string NationalNo { get; set; }
 
             [DTOs.DbColumnAttribute("Department")]
-            string Department { get; set; }
+            public string Department { get; set; }
 
 
             [DTOs.DbColumnAttribute("JobTitle")]
-            string JobTitle { get; set; }
+            public string JobTitle { get; set; }
 
             [DTOs.DbColumnAttribute("HireDate")]
-            DateTime HireDate { get; set; }
+            public DateTime HireDate { get; set; }
 
             [DTOs.DbColumnAttribute("Status")]
-            byte Status { get; set; }
+            public string Status { get; set; }
             /// <summary>
             /// FullName Of Direct Manger
             /// </summary>
             /// 
             [DTOs.DbColumnAttribute("DirectManager")]
-            string DirectManager { get; set; }
+            public string DirectManager { get; set; }
 
 
 

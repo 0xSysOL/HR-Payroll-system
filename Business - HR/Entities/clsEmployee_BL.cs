@@ -1,9 +1,10 @@
 ﻿using Data_Layer.Entities;
 using Models.DTOs;
 using Models.Enums;
-using System.Data;
-using static Models.Enums.M_Enums;
+using Models.Filters;
 using static Business___HR.Validations.MEmployeeValidations;
+using static Models.DTOs.clsDTOs_2;
+using static Models.Enums.M_Enums;
 namespace Business___HR.Entities
 {
     public class clsEmployee_BL
@@ -11,13 +12,13 @@ namespace Business___HR.Entities
 
         MEmployee StrEmployee;
         eMode _eMode;
-            
+
 
         public clsEmployee_BL(MEmployee StrEmployee)
         {
             this.StrEmployee = StrEmployee;
             _eMode = eMode.Add;
-        } 
+        }
         public clsEmployee_BL(int EmployeeID)
         {
             _eMode = eMode.Update;
@@ -31,7 +32,7 @@ namespace Business___HR.Entities
 
         public bool Save()
         {
-            if (CheckFromInputs_IsNull(StrEmployee,true))
+            if (CheckFromInputs_IsNull(StrEmployee, true))
                 return false;
 
             if (!IsValidInput(StrEmployee))
@@ -120,19 +121,19 @@ namespace Business___HR.Entities
 
 
         }
-        public static List<MEmployee>   SelectRecords(int PageNumber,int RowsPerPage)
+        public static List<MEmployee> SelectRecords(int PageNumber, int RowsPerPage)
         {
 
 
             return clsEmployee_DL.SelectRecords(PageNumber, RowsPerPage);
 
         }
-        public static bool Delete(int EmployeeID) 
+        public static bool Delete(int EmployeeID)
         {
             return clsEmployee_DL.Delete(EmployeeID);
         }
 
-
+        public static List<MEmployeeDirectory>? EmployeeDirectory(MEmployeeDirectoryFilter filter) => clsEmployee_DL.EmployeeDirectory(filter);
 
 
     }

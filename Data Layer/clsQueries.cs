@@ -65,9 +65,9 @@ namespace Data_Layer
             public static string GetEmployeeByID = "GetEmployeeByID";
             public static string SelectRecordsAndChooseColumns = "SelectRecordsAndChooseColumns_Employee";
             public static string SelectRecords = "SelectRecords_Employee";
+            public static string EmployeeDirectory = "EmployeeDirectory";
 
             public static string Delete = "DeleteEmployee";
-
         }
 
 

@@ -1,9 +1,11 @@
 ﻿using Data_Layer.Configuration;
 using Microsoft.Data.SqlClient;
 using Models.DTOs;
+using Models.Filters;
 using System.Data;
 using static Data_Layer.clsQueries;
 using static Data_Layer.Utilities_DB;
+using static Models.DTOs.clsDTOs_2;
 namespace Data_Layer.Entities
 {
     public class clsEmployee_DL
@@ -123,6 +125,25 @@ namespace Data_Layer.Entities
 
 
         }
+
+        public static List<MEmployeeDirectory>? EmployeeDirectory(MEmployeeDirectoryFilter filter)
+        {
+
+            using(SqlConnection connection = clsSetting.GetSqlConnection())
+            {
+                SqlCommand command = GetSQL_Command(clsQEmployee.EmployeeDirectory, connection, CommandType.StoredProcedure);
+                AddParametersWithValue<MEmployeeDirectoryFilter>(command, filter);
+                connection.Open();
+                return ConvertRowsToClassesOB<MEmployeeDirectory>(SelectRecords_Execute(command));
+            }
+
+
+        }
+
+
+
+
+
     }
 
 
