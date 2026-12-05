@@ -3,7 +3,7 @@ using Microsoft.Data.SqlClient;
 using static Data_Layer.clsQueries;
 using static Data_Layer.clsQueries.clsQMonthlyPayroll;
 using static Data_Layer.Utilities_DB;
-using static Models.DTOs.clsDTOs_2;
+using static Models.DTOs.NotValDTO_Employee;
 using static System.Data.CommandType;
 namespace Data_Layer.Entities
 {

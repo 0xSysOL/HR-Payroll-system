@@ -1,11 +1,12 @@
 ﻿using Data_Layer.Configuration;
 using Microsoft.Data.SqlClient;
 using Models.DTOs;
+using Models.DTOs.DTO_Employees;
 using Models.Filters;
 using System.Data;
 using static Data_Layer.clsQueries;
 using static Data_Layer.Utilities_DB;
-using static Models.DTOs.clsDTOs_2;
+using static Models.DTOs.DTO_Employees.MEmployeeDirectory;
 namespace Data_Layer.Entities
 {
     public class clsEmployee_DL

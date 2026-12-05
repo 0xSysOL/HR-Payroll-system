@@ -2,8 +2,8 @@
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Models.DTOs;
+using Models.DTOs.DTO_Employees;
 using Models.Filters;
-using static Models.DTOs.clsDTOs_2;
 namespace Api_Layer.Controllers.Employees
 {
     [Route("api/[controller]")]
@@ -19,7 +19,21 @@ namespace Api_Layer.Controllers.Employees
         public ActionResult<MEmployeeDirectory> EmployeeDirectory([FromQuery] MEmployeeDirectoryFilter filter)
         {
 
-            return Ok(clsEmployee_BL.EmployeeDirectory(filter));
+            try
+            {
+                return Ok(clsEmployee_BL.EmployeeDirectory(filter));
+
+            }catch(Exception e)
+            {
+                /* to func*/ 
+                //_ = Task.Run(async () =>
+                //{
+                //    await clsClient_BL.Start(clsAPIUtilities.ConvertExceptionToCostum(e));
+                //});
+
+                return StatusCode(500);
+            }
+
         }
 
 

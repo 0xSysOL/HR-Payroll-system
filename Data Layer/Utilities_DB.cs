@@ -213,20 +213,8 @@ namespace Data_Layer
         public static object Scalar_Execute(SqlCommand command)
         {
 
-            try
-            {
+            
                 return command.ExecuteScalar();
-
-            }
-            catch (Exception ex)
-            {
-                Console.WriteLine(ex.Message);
-
-            }
-
-            return null;
-
-
 
         }
         public static object ExecuteNoneQu(SqlCommand command)

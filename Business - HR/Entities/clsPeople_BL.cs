@@ -1,5 +1,6 @@
 ﻿using Data_Layer.Entities;
 using Models.DTOs;
+using Models.DTOs.DTO_People;
 using Models.Enums;
 using static Models.Enums.M_Enums;
 namespace Business___HR.Entities
@@ -149,7 +150,7 @@ namespace Business___HR.Entities
         }
 
 
-
+        public static PersonalInformation? PersonalInformation(string NationalNo) => clsPeople_DL.PersonalInformation(NationalNo);
 
     }
 

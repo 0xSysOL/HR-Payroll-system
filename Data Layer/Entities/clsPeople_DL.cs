@@ -1,8 +1,10 @@
 ﻿using Data_Layer.Configuration;
 using Microsoft.Data.SqlClient;
 using Models.DTOs;
+using Models.DTOs.DTO_People;
 using System.Data;
 using static Data_Layer.clsQueries;
+using static Models.DTOs.DTO_People.PersonalInformation;
 namespace Data_Layer.Entities
 {
     public class clsPeople_DL
@@ -137,6 +139,23 @@ namespace Data_Layer.Entities
 
             }
 
+
+        }
+
+
+
+        public static PersonalInformation? PersonalInformation(string NationalNo)
+        {
+         
+            using (SqlConnection connection = clsSetting.GetSqlConnection())
+            {
+                SqlCommand command = Utilities_DB.GetSQL_Command(clsQPeople.PersonalInfo, connection, CommandType.StoredProcedure);
+                command.Parameters.AddWithValue("NationalNo", NationalNo);
+                connection.Open();
+
+                return Utilities_DB.ConvertRowToClassesOB<PersonalInformation>(Utilities_DB.SelectRecords_Execute(command));
+
+            }
 
         }
     }

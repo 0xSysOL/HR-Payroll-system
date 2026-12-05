@@ -1,5 +1,5 @@
 ﻿using Data_Layer.Entities;
-using static Models.DTOs.clsDTOs_2;
+using static Models.DTOs.NotValDTO_Employee;
 
 namespace Business_Payroll.Entities
 {

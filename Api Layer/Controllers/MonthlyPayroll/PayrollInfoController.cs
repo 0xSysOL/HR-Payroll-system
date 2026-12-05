@@ -1,7 +1,7 @@
 ﻿using Business___HR.Entities;
 using Business_Payroll.Entities;
 using Microsoft.AspNetCore.Mvc;
-using static Models.DTOs.clsDTOs_2;
+using static Models.DTOs.NotValDTO_Employee;
 
 namespace Api_Layer.Controllers.MonthlyPayroll
 {

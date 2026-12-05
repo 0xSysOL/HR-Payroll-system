@@ -39,7 +39,9 @@ namespace Data_Layer
             public static string SelectRecordsAndChooseColumns = "SelectRecordsAndChooseColumns_People";
             public static string IsNationalNoExists = "IsNationalNoExists";
             public static string IsPersonIDExists = "IsPersonExists";
-            public static string GetPersonIDByID = "GetPersonIDByID"; 
+            public static string GetPersonIDByID = "GetPersonIDByID";
+
+            public static string PersonalInfo = "PersonalInformation";
 
         }
 

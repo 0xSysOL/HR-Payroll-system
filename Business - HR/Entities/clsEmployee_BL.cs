@@ -1,9 +1,9 @@
 ﻿using Data_Layer.Entities;
 using Models.DTOs;
+using Models.DTOs.DTO_Employees;
 using Models.Enums;
 using Models.Filters;
 using static Business___HR.Validations.MEmployeeValidations;
-using static Models.DTOs.clsDTOs_2;
 using static Models.Enums.M_Enums;
 namespace Business___HR.Entities
 {
