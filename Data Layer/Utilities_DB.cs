@@ -414,6 +414,9 @@ namespace Data_Layer
 
                 Type Reflection = typeof(T);
                 PropertyInfo[] properties = Reflection.GetProperties();
+                if (properties.Length == 0)
+                    throw new Exception($"The Properties is Empty. Name of Class {typeof(T).Name}");
+
                 AddToCacheDictionary(typeof(T).Name, properties);
 
                 return _ConvertRowsToClassesOB<T>(Rows, properties);

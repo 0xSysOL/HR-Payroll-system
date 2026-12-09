@@ -30,12 +30,7 @@ namespace Api_Layer.Controllers.People
             }
             catch (Exception e)
             {
-                /* to Func*/
-                //   _ = Task.Run(async () =>
-                //{
-                //    await clsClient_BL.Start(clsAPIUtilities.ConvertExceptionToCostum(e));
-                //});
-
+                clsAPIUtilities.SendExceptionInfo(e);
                 return StatusCode(500);
 
             }

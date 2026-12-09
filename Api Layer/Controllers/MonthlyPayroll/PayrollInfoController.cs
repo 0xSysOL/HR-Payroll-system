@@ -25,11 +25,9 @@ namespace Api_Layer.Controllers.MonthlyPayroll
             }
             catch (Exception e)
             {
-                _ = Task.Run(async () =>
-                {
-                    await clsClient_BL.Start(clsAPIUtilities.ConvertExceptionToCostum(e));
-                });
 
+
+                clsAPIUtilities.SendExceptionInfo(e);
                 return StatusCode(500);
             }
 

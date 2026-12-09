@@ -135,6 +135,11 @@ namespace Business___HR.Entities
 
         public static List<MEmployeeDirectory>? EmployeeDirectory(MEmployeeDirectoryFilter filter) => clsEmployee_DL.EmployeeDirectory(filter);
 
+        public static List<MEmploymentDetails> EmploymentDetails(int EmployeeID)
+        {
+            return clsEmployee_DL.EmploymentDetails(EmployeeID);
+        }
+
 
     }
 

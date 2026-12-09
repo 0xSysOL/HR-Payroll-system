@@ -141,6 +141,18 @@ namespace Data_Layer.Entities
 
         }
 
+        public static List<MEmploymentDetails> EmploymentDetails(int EmployeeID)
+        {
+
+            using (SqlConnection connection = clsSetting.GetSqlConnection())
+            {
+                SqlCommand command = GetSQL_Command(clsQEmployee.EmploymentDetails, connection, CommandType.StoredProcedure);
+                command.Parameters.AddWithValue("EmployeeID", EmployeeID);
+                connection.Open();
+                return ConvertRowsToClassesOB<MEmploymentDetails>(SelectRecords_Execute(command));
+            }
+            
+        }
 
 
 

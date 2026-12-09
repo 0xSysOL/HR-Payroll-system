@@ -17,7 +17,7 @@ if (app.Environment.IsDevelopment())
     app.UseSwaggerUI();
     app.MapOpenApi();
 }
-
+ 
 app.UseHttpsRedirection();
 
 app.UseAuthorization();

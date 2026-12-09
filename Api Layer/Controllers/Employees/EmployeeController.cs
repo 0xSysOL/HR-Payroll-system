@@ -18,25 +18,44 @@ namespace Api_Layer.Controllers.Employees
 
         public ActionResult<MEmployeeDirectory> EmployeeDirectory([FromQuery] MEmployeeDirectoryFilter filter)
         {
-
+                
             try
             {
                 return Ok(clsEmployee_BL.EmployeeDirectory(filter));
 
             }catch(Exception e)
             {
-                /* to func*/ 
-                //_ = Task.Run(async () =>
-                //{
-                //    await clsClient_BL.Start(clsAPIUtilities.ConvertExceptionToCostum(e));
-                //});
-
-                return StatusCode(500);
+                clsAPIUtilities.SendExceptionInfo(e);
+                return StatusCode(StatusCodes.Status500InternalServerError);
             }
 
         }
 
 
+        [HttpGet("GetEmployeeDetails/{EmployeeID:int}",Name = "Employment Details")]
+        [ProducesResponseType(StatusCodes.Status404NotFound)]
+        [ProducesResponseType(StatusCodes.Status204NoContent)]
+        [ProducesResponseType(StatusCodes.Status500InternalServerError)]
+        [ProducesResponseType(StatusCodes.Status200OK)]
+
+        public ActionResult<MEmploymentDetails> EmploymentDetails(int EmployeeID)
+        {
+
+            try
+            {
+                if (!clsEmployee_BL.IsEmployeeExists(EmployeeID))
+                    return StatusCode(StatusCodes.Status204NoContent);
+
+
+                return Ok(clsEmployee_BL.EmploymentDetails(EmployeeID));
+            }
+            catch (Exception e) 
+            {
+                clsAPIUtilities.ConvertExceptionToCostum(e);
+                return StatusCode(StatusCodes.Status500InternalServerError);
+            }
+             
+        } 
 
     }
 
