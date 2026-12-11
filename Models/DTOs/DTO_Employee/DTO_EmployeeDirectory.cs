@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Models.DTOs.DTO_Employees
+﻿namespace Models.DTOs.DTO_Employees
 {
 
     /// <summary>
@@ -47,7 +43,7 @@ namespace Models.DTOs.DTO_Employees
     public class MEmploymentDetails
     {
         [DbColumn("EmployeeID")]
-     public   int ID { get; set; }
+        public int ID { get; set; }
 
         [DbColumn("HireDate")]
         public DateTime HireDate { get; set; }
@@ -72,6 +68,35 @@ namespace Models.DTOs.DTO_Employees
 
     }
 
+
+
+    public class MEmployeeTeamAndManagerRelationship
+    {
+
+        public class clsManager
+        {
+            public int NumberOfDirectReports { get; set; }
+            public string Manager { get; set; }
+
+            public List<clsEmployee> Team = new List<clsEmployee>();
+
+
+        }
+
+        public class clsEmployee
+        {
+            public string EmployeeName { get; set; }
+            public string JobTitle { get; set; }
+            public string Department { get; set; }
+            public DateTime HireDate { get; set; }
+            public string Status { get; set; }
+
+
+
+        }
+
+
+    }
 
 
 }
