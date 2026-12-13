@@ -4,6 +4,7 @@ using Models.DTOs.DTO_Employees;
 using Models.Enums;
 using Models.Filters;
 using static Business___HR.Validations.MEmployeeValidations;
+using static Models.DTOs.DTO_Employees.MEmployeeTeamAndManagerRelationship;
 using static Models.Enums.M_Enums;
 namespace Business___HR.Entities
 {
@@ -138,6 +139,12 @@ namespace Business___HR.Entities
         public static List<MEmploymentDetails> EmploymentDetails(int EmployeeID)
         {
             return clsEmployee_DL.EmploymentDetails(EmployeeID);
+        }
+
+        public static MManager GetTeamANDManger(int ManagerID)
+        {
+
+            return clsEmployee_DL.GetTeamANDManger(ManagerID);
         }
 
 

@@ -43,6 +43,20 @@ namespace Data_Layer
             command.CommandType = commandType;
             return command;
         }
+        /// <summary>
+        /// initialize SqlCommand with transaction
+        /// </summary>
+        /// <param name="TextQ"></param>
+        /// <param name="connection"></param>
+        /// <param name="commandType"></param>
+        /// <param name="transaction"></param>
+        /// <returns></returns>
+        public static SqlCommand GetSQL_CommandWithTransaction(string TextQ, SqlConnection connection, CommandType commandType, SqlTransaction transaction)
+        {
+            SqlCommand command = new SqlCommand(TextQ, connection, transaction);
+            command.CommandType = commandType;
+            return command;
+        }
 
         /// <summary>
         /// we Should Use This Method For Inserting That We Add 3-4 or more 
@@ -213,8 +227,8 @@ namespace Data_Layer
         public static object Scalar_Execute(SqlCommand command)
         {
 
-            
-                return command.ExecuteScalar();
+
+            return command.ExecuteScalar();
 
         }
         public static object ExecuteNoneQu(SqlCommand command)

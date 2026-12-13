@@ -4,6 +4,7 @@ using Microsoft.AspNetCore.Mvc;
 using Models.DTOs;
 using Models.DTOs.DTO_Employees;
 using Models.Filters;
+using static Models.DTOs.DTO_Employees.MEmployeeTeamAndManagerRelationship;
 namespace Api_Layer.Controllers.Employees
 {
     [Route("api/[controller]")]
@@ -55,8 +56,26 @@ namespace Api_Layer.Controllers.Employees
                 return StatusCode(StatusCodes.Status500InternalServerError);
             }
              
-        } 
+        }
 
+
+        [HttpGet("GetTeamAndManager/{ManagerID:int}",Name ="Get Team_Manager")]
+        public ActionResult<MManager> GetTeamANDManger(int ManagerID)
+        {
+            try
+            {
+                if (!clsEmployee_BL.IsEmployeeExists(ManagerID))
+                    return StatusCode(StatusCodes.Status204NoContent);
+                return Ok(clsEmployee_BL.GetTeamANDManger(ManagerID));
+
+            }
+            catch(Exception e)
+            {
+                clsAPIUtilities.ConvertExceptionToCostum(e);
+                return StatusCode(StatusCodes.Status500InternalServerError);
+            }
+
+        }
     }
 
 

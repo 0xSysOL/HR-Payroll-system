@@ -7,6 +7,7 @@ using System.Data;
 using static Data_Layer.clsQueries;
 using static Data_Layer.Utilities_DB;
 using static Models.DTOs.DTO_Employees.MEmployeeDirectory;
+using static Models.DTOs.DTO_Employees.MEmployeeTeamAndManagerRelationship;
 namespace Data_Layer.Entities
 {
     public class clsEmployee_DL
@@ -154,6 +155,32 @@ namespace Data_Layer.Entities
             
         }
 
+        public static MManager GetTeamANDManger(int ManagerID)
+        {
+            MManager ManagerANDTeam = null;
+            using (SqlConnection connection = clsSetting.GetSqlConnection())
+            {
+                SqlCommand command = GetSQL_Command(clsQEmployee.GetManger, connection, CommandType.StoredProcedure);
+                command.Parameters.AddWithValue("ManagerID", ManagerID);
+                connection.Open();
+
+                ManagerANDTeam = ConvertRowToClassesOB<MManager>(SelectRecords_Execute(command));
+                if (ManagerANDTeam == null)
+                    throw new Exception("Fail To Get Manger Information");
+
+                command = GetSQL_Command(clsQEmployee.GetTeam, connection, CommandType.StoredProcedure);
+                command.Parameters.AddWithValue("ManagerID", ManagerID);
+
+                ManagerANDTeam.Team = ConvertRowsToClassesOB<MTeamEmployees>(SelectRecords_Execute(command));
+                if (ManagerANDTeam.Team == null)
+                    throw new Exception("Fail To Get Team Information");
+
+
+            }
+
+
+            return ManagerANDTeam;
+        }
 
 
 

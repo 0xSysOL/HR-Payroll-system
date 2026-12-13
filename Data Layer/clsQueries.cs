@@ -69,7 +69,8 @@ namespace Data_Layer
             public static string SelectRecords = "SelectRecords_Employee";
             public static string EmployeeDirectory = "EmployeeDirectory";
             public static string EmploymentDetails = "EmploymentDetails";
-
+            public static string GetManger = "GetManagerNameWithCountOfDirectReport";
+            public static string GetTeam = "GetTeam";
             public static string Delete = "DeleteEmployee";
         }
 
