@@ -1,14 +1,16 @@
 ﻿using Data_Layer.Configuration;
 using Microsoft.Data.SqlClient;
 using Models.DTOs;
+using Models.DTOs.DTO_Termination;
 using System;
 using System.Collections.Generic;
 using System.Data;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using static System.Data.CommandType;
 using static Data_Layer.clsQueries;
+using static System.Data.CommandType;
+using static Data_Layer.Utilities_DB;
 namespace Data_Layer.Entities
 {
     public class clsTermination_DL
@@ -28,7 +30,17 @@ namespace Data_Layer.Entities
 
 
         }
+        public static List<TerminationHistory> TerminationsHistory(int EmployeeID)
+        {
+            using (SqlConnection connection = clsSetting.GetSqlConnection())
+            {
+                SqlCommand command = GetSQL_Command(clsQEmployee.GetTerminationsHistory, connection,StoredProcedure);
+                command.Parameters.AddWithValue("EmployeeID", EmployeeID);
+                connection.Open();
+                return ConvertRowsToClassesOB<TerminationHistory>(SelectRecords_Execute(command));
+            }
 
+        }
 
     }
 

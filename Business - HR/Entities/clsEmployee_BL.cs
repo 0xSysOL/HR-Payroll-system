@@ -1,10 +1,12 @@
 ﻿using Data_Layer.Entities;
 using Models.DTOs;
+using Models.DTOs.DTO_Employee;
 using Models.DTOs.DTO_Employees;
+using Models.DTOs.DTO_Termination;
 using Models.Enums;
 using Models.Filters;
 using static Business___HR.Validations.MEmployeeValidations;
-using static Models.DTOs.DTO_Employees.MEmployeeTeamAndManagerRelationship;
+using static Models.DTOs.DTO_Employee.MEmployeeTeamAndManagerRelationship;
 using static Models.Enums.M_Enums;
 namespace Business___HR.Entities
 {
@@ -147,10 +149,7 @@ namespace Business___HR.Entities
             return clsEmployee_DL.GetTeamANDManger(ManagerID);
         }
 
-        public static List<TerminationHistory> TerminationsHistory(int EmployeeID)
-        {
-            return clsEmployee_DL.TerminationsHistory(EmployeeID);
-        }
+     
         public static bool IsManagerHasSubordinates(int ManagerID)
         {
             return clsEmployee_DL.IsManagerHasSubordinates(ManagerID);

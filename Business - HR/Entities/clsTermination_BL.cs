@@ -1,5 +1,9 @@
-﻿using Data_Layer.Entities;
+﻿using Data_Layer.Configuration;
+using Data_Layer.Entities;
+using Microsoft.Data.SqlClient;
 using Models.DTOs;
+using Models.DTOs.DTO_Termination;
+using System.Data;
 
 namespace Business___HR.Entities
 {
@@ -52,7 +56,10 @@ namespace Business___HR.Entities
 
         }
 
-
+        public static List<TerminationHistory> TerminationsHistory(int EmployeeID)
+        {
+            return clsEmployee_DL.TerminationsHistory(EmployeeID);
+        }
 
     }
 

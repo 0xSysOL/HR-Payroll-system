@@ -1,13 +1,14 @@
 ﻿using Data_Layer.Configuration;
 using Microsoft.Data.SqlClient;
 using Models.DTOs;
+using Models.DTOs.DTO_Employee;
 using Models.DTOs.DTO_Employees;
+using Models.DTOs.DTO_Termination;
 using Models.Filters;
 using System.Data;
 using static Data_Layer.clsQueries;
 using static Data_Layer.Utilities_DB;
-using static Models.DTOs.DTO_Employees.MEmployeeDirectory;
-using static Models.DTOs.DTO_Employees.MEmployeeTeamAndManagerRelationship;
+using static Models.DTOs.DTO_Employee.MEmployeeTeamAndManagerRelationship;
 namespace Data_Layer.Entities
 {
     public class clsEmployee_DL
