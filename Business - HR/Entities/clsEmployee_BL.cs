@@ -147,7 +147,15 @@ namespace Business___HR.Entities
             return clsEmployee_DL.GetTeamANDManger(ManagerID);
         }
 
+        public static List<TerminationHistory> TerminationsHistory(int EmployeeID)
+        {
+            return clsEmployee_DL.TerminationsHistory(EmployeeID);
+        }
+        public static bool IsManagerHasSubordinates(int ManagerID)
+        {
+            return clsEmployee_DL.IsManagerHasSubordinates(ManagerID);
 
+        }
     }
 
 

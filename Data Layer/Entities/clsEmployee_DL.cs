@@ -182,7 +182,28 @@ namespace Data_Layer.Entities
             return ManagerANDTeam;
         }
 
+        public static List<TerminationHistory> TerminationsHistory(int EmployeeID)
+        {
+            using(SqlConnection connection = clsSetting.GetSqlConnection())
+            {
+                SqlCommand command = GetSQL_Command(clsQEmployee.GetTerminationsHistory, connection, CommandType.StoredProcedure);
+                command.Parameters.AddWithValue("EmployeeID", EmployeeID);
+                connection.Open();
+                return ConvertRowsToClassesOB<TerminationHistory>(SelectRecords_Execute(command));
+            }
 
+        }
+        public static bool IsManagerHasSubordinates(int ManagerID)
+        {
+
+            using(SqlConnection connection = clsSetting.GetSqlConnection())
+            {
+                SqlCommand command = GetSQL_Command(clsQEmployee.IsManagerHasSubordinates, connection, CommandType.StoredProcedure);
+                command.Parameters.AddWithValue("ManagerID",ManagerID);
+                connection.Open();
+                return Scalar_Execute(command) != null;
+            }
+        }
 
     }
 

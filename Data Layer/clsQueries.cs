@@ -64,6 +64,7 @@ namespace Data_Layer
             public static string Add = "AddEmployee";
             public static string Update = "UpdateEmployee";
             public static string IsEmployeeExists = "IsEmployeeExists";
+            public static string IsManagerHasSubordinates = "IsManagerHasSubordinates";
             public static string GetEmployeeByID = "GetEmployeeByID";
             public static string SelectRecordsAndChooseColumns = "SelectRecordsAndChooseColumns_Employee";
             public static string SelectRecords = "SelectRecords_Employee";
@@ -71,6 +72,7 @@ namespace Data_Layer
             public static string EmploymentDetails = "EmploymentDetails";
             public static string GetManger = "GetManagerNameWithCountOfDirectReport";
             public static string GetTeam = "GetTeam";
+            public static string GetTerminationsHistory = "TerminationHistory";
             public static string Delete = "DeleteEmployee";
         }
 

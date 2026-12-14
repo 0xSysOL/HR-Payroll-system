@@ -114,6 +114,13 @@
 
     public class TerminationHistory
     {
+       public DateTime TerminationDate { get; set; }
+
+        public string Reason { get; set; }
+
+        public string? Description { get; set; }
+
+        public string RecordedBy { get; set; }
 
     }
 
