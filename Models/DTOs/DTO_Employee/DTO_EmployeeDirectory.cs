@@ -81,7 +81,7 @@
             [DbColumn("Manager")]
             public string Manager { get; set; }
 
-            public List<MTeamEmployees> Team { get; set;} = new();
+            public List<MTeamEmployees> Team { get; set; } = new();
 
 
         }
@@ -114,11 +114,18 @@
 
     public class TerminationHistory
     {
-       public DateTime TerminationDate { get; set; }
+        [DbColumn("TerminationDate")]
+        public DateTime TerminationDate { get; set; }
 
+        [DbColumn("Reason")]
         public string Reason { get; set; }
 
+
+        [DbColumn("Description")]
         public string? Description { get; set; }
+
+
+        [DbColumn("RecordedBy")]
 
         public string RecordedBy { get; set; }
 

@@ -87,6 +87,7 @@ namespace Api_Layer.Controllers.Employees
         [HttpGet("GetTerminationsHistory/{EmployeeID:int}", Name = "Get Terminations History")]
         [ProducesResponseType(StatusCodes.Status204NoContent)]
         [ProducesResponseType(StatusCodes.Status500InternalServerError)]
+        [ProducesResponseType(StatusCodes.Status200OK)]
 
         public ActionResult<TerminationHistory> GetTerminationsHistory(int EmployeeID)
         {

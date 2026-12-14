@@ -72,7 +72,7 @@ namespace Data_Layer
             public static string EmploymentDetails = "EmploymentDetails";
             public static string GetManger = "GetManagerNameWithCountOfDirectReport";
             public static string GetTeam = "GetTeam";
-            public static string GetTerminationsHistory = "TerminationHistory";
+            public static string GetTerminationsHistory = "TerminationsHistory";
             public static string Delete = "DeleteEmployee";
         }
 
