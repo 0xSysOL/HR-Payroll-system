@@ -1,5 +1,7 @@
 ﻿using Data_Layer.Entities;
 using Models.DTOs;
+using Models.DTOs.DTO_Application;
+using Models.Filters;
 using static Models.Enums.M_Enums;
 namespace Business___HR.Entities
 {
@@ -51,9 +53,15 @@ namespace Business___HR.Entities
 
 
 
+  
+        public static List<ApplicationActivity> GetApplicationActivities(MFilterApplicationActivity mFilterApplication)
+        {
+
+
+            return clsApplication_DL.GetApplicationActivities(mFilterApplication);
+        } 
         // Update SelectRecords
         // SelectRecords
-
         public static List<MApplication> SelectRecords(int PageNumber, int RowPerPage)
         {
 

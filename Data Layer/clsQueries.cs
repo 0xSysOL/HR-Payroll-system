@@ -84,7 +84,7 @@ namespace Data_Layer
 
             public static string SelectRecords = "SelectRecords_Applications";
             public static string GetApplicationByID = "GetApplicationByID";
-
+            public static string GetApplicationActivities = "ApplicationActivities";
             public static string IsApplicationExists = "IsApplicationExists";
 
         }

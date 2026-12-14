@@ -53,7 +53,7 @@ namespace Api_Layer.Controllers.Employees
             }
             catch (Exception e)
             {
-                clsAPIUtilities.ConvertExceptionToCostum(e);
+                clsAPIUtilities.SendExceptionInfo(e);
                 return StatusCode(StatusCodes.Status500InternalServerError);
             }
 
@@ -80,7 +80,7 @@ namespace Api_Layer.Controllers.Employees
             }
             catch (Exception e)
             {
-                clsAPIUtilities.ConvertExceptionToCostum(e);
+                clsAPIUtilities.SendExceptionInfo(e);
                 return StatusCode(StatusCodes.Status500InternalServerError);
             }
 
