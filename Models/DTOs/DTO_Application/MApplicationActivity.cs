@@ -4,7 +4,7 @@ using System.Text;
 
 namespace Models.DTOs.DTO_Application
 {
-    public class ApplicationActivity
+    public class MApplicationActivity
     {
 
 

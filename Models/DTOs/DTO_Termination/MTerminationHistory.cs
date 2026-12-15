@@ -4,7 +4,7 @@ using System.Text;
 
 namespace Models.DTOs.DTO_Termination
 {
-    public class TerminationHistory
+    public class MTerminationHistory
     {
         [DbColumn("TerminationDate")]
         public DateTime TerminationDate { get; set; }

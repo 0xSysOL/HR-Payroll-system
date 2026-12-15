@@ -112,6 +112,11 @@ namespace Data_Layer
         {
 
             public static string AddVacation = "AddVacation";
+
+            public static string GetVacationOverview = "GetVacationOverview";
+            public static string GetEmployeeVacationRecord = "GetEmployeeVacationRecords";
+
+
         }
 
     }

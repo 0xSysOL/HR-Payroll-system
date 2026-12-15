@@ -30,14 +30,14 @@ namespace Data_Layer.Entities
 
 
         }
-        public static List<TerminationHistory> TerminationsHistory(int EmployeeID)
+        public static List<MTerminationHistory> TerminationsHistory(int EmployeeID)
         {
             using (SqlConnection connection = clsSetting.GetSqlConnection())
             {
                 SqlCommand command = GetSQL_Command(clsQEmployee.GetTerminationsHistory, connection,StoredProcedure);
                 command.Parameters.AddWithValue("EmployeeID", EmployeeID);
                 connection.Open();
-                return ConvertRowsToClassesOB<TerminationHistory>(SelectRecords_Execute(command));
+                return ConvertRowsToClassesOB<MTerminationHistory>(SelectRecords_Execute(command));
             }
 
         }

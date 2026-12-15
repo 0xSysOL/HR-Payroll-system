@@ -1,6 +1,6 @@
 ﻿namespace Models.DTOs.DTO_People
 {
-    public class PersonalInformation
+    public class MPersonalInformation
     {
         [DTOs.DbColumn("FirstName")]
       public  string FirstName { get; set; }

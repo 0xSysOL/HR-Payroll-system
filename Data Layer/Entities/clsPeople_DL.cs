@@ -4,7 +4,7 @@ using Models.DTOs;
 using Models.DTOs.DTO_People;
 using System.Data;
 using static Data_Layer.clsQueries;
-using static Models.DTOs.DTO_People.PersonalInformation;
+using static Models.DTOs.DTO_People.MPersonalInformation;
 namespace Data_Layer.Entities
 {
     public class clsPeople_DL
@@ -144,7 +144,7 @@ namespace Data_Layer.Entities
 
 
 
-        public static PersonalInformation? PersonalInformation(string NationalNo)
+        public static MPersonalInformation? PersonalInformation(string NationalNo)
         {
          
             using (SqlConnection connection = clsSetting.GetSqlConnection())
@@ -153,7 +153,7 @@ namespace Data_Layer.Entities
                 command.Parameters.AddWithValue("NationalNo", NationalNo);
                 connection.Open();
 
-                return Utilities_DB.ConvertRowToClassesOB<PersonalInformation>(Utilities_DB.SelectRecords_Execute(command));
+                return Utilities_DB.ConvertRowToClassesOB<MPersonalInformation>(Utilities_DB.SelectRecords_Execute(command));
 
             }
 

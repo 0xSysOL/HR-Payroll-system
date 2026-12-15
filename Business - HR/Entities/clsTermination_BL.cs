@@ -56,7 +56,7 @@ namespace Business___HR.Entities
 
         }
 
-        public static List<TerminationHistory> TerminationsHistory(int EmployeeID)
+        public static List<MTerminationHistory> TerminationsHistory(int EmployeeID)
         {
             return clsEmployee_DL.TerminationsHistory(EmployeeID);
         }

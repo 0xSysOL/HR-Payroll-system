@@ -129,13 +129,13 @@ namespace Data_Layer.Entities
 
         }
 
-        public static List<MEmployeeDirectory>? EmployeeDirectory(MEmployeeDirectoryFilter filter)
+        public static List<MEmployeeDirectory>? EmployeeDirectory(MFilterEmployeeDirectory filter)
         {
 
             using(SqlConnection connection = clsSetting.GetSqlConnection())
             {
                 SqlCommand command = GetSQL_Command(clsQEmployee.EmployeeDirectory, connection, CommandType.StoredProcedure);
-                AddParametersWithValue<MEmployeeDirectoryFilter>(command, filter);
+                AddParametersWithValue<MFilterEmployeeDirectory>(command, filter);
                 connection.Open();
                 return ConvertRowsToClassesOB<MEmployeeDirectory>(SelectRecords_Execute(command));
             }
@@ -183,14 +183,14 @@ namespace Data_Layer.Entities
             return ManagerANDTeam;
         }
 
-        public static List<TerminationHistory> TerminationsHistory(int EmployeeID)
+        public static List<MTerminationHistory> TerminationsHistory(int EmployeeID)
         {
             using(SqlConnection connection = clsSetting.GetSqlConnection())
             {
                 SqlCommand command = GetSQL_Command(clsQEmployee.GetTerminationsHistory, connection, CommandType.StoredProcedure);
                 command.Parameters.AddWithValue("EmployeeID", EmployeeID);
                 connection.Open();
-                return ConvertRowsToClassesOB<TerminationHistory>(SelectRecords_Execute(command));
+                return ConvertRowsToClassesOB<MTerminationHistory>(SelectRecords_Execute(command));
             }
 
         }

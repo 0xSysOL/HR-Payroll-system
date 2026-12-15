@@ -17,7 +17,7 @@ namespace Api_Layer.Controllers.Terminations
         [ProducesResponseType(StatusCodes.Status500InternalServerError)]
         [ProducesResponseType(StatusCodes.Status200OK)]
 
-        public ActionResult<TerminationHistory> GetTerminationsHistory(int EmployeeID)
+        public ActionResult<MTerminationHistory> GetTerminationsHistory(int EmployeeID)
         {
             try
             {

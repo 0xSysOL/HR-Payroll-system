@@ -2,7 +2,7 @@
 
 namespace Models.Filters
 {
-    public class Pagination
+    public class MPagination
     {
 
 

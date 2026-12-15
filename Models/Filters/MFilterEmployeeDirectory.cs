@@ -1,6 +1,6 @@
 ﻿namespace Models.Filters
 {
-    public class MEmployeeDirectoryFilter
+    public class MFilterEmployeeDirectory
     {
 
         [DTOs.DbColumnAttribute("ColumnName")]

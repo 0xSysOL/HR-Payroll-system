@@ -46,14 +46,14 @@ namespace Data_Layer.Entities
 
         }
 
-        public static List<ApplicationActivity> GetApplicationActivities(MFilterApplicationActivity mFilterApplication)
+        public static List<MApplicationActivity> GetApplicationActivities(MFilterApplicationActivity mFilterApplication)
         {
             using(SqlConnection connection = clsSetting.GetSqlConnection())
             {
                 SqlCommand command = Utilities_DB.GetSQL_Command(clsQApplication.GetApplicationActivities, connection, CommandType.StoredProcedure);
                 Utilities_DB.AddParametersWithValue<MFilterApplicationActivity>(command, mFilterApplication);
                 connection.Open();
-                return Utilities_DB.ConvertRowsToClassesOB<ApplicationActivity>(Utilities_DB.SelectRecords_Execute(command));
+                return Utilities_DB.ConvertRowsToClassesOB<MApplicationActivity>(Utilities_DB.SelectRecords_Execute(command));
             }
 
 

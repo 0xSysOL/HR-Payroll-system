@@ -2,7 +2,7 @@
 
 namespace Models.Filters
 {
-    public class MFilterApplicationActivity : Pagination
+    public class MFilterApplicationActivity : MPagination
     {
         [DbColumn("ApplicationType")]
         public byte? ApplicationType { get; set; }

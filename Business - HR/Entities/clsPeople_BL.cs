@@ -150,7 +150,7 @@ namespace Business___HR.Entities
         }
 
 
-        public static PersonalInformation? PersonalInformation(string NationalNo) => clsPeople_DL.PersonalInformation(NationalNo);
+        public static MPersonalInformation? PersonalInformation(string NationalNo) => clsPeople_DL.PersonalInformation(NationalNo);
 
     }
 

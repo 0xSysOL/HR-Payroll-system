@@ -18,7 +18,7 @@ namespace Api_Layer.Controllers.People
 
         [HttpGet("GetPersonalInfo{NationalNo}", Name = "Get Perosnal Information")]
         [ProducesResponseType(StatusCodes.Status404NotFound)]
-        public ActionResult<PersonalInformation> GetPersonalInformation(string NationalNo)
+        public ActionResult<MPersonalInformation> GetPersonalInformation(string NationalNo)
         {
 
             try

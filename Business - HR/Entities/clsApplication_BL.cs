@@ -54,9 +54,8 @@ namespace Business___HR.Entities
 
 
   
-        public static List<ApplicationActivity> GetApplicationActivities(MFilterApplicationActivity mFilterApplication)
+        public static List<MApplicationActivity> GetApplicationActivities(MFilterApplicationActivity mFilterApplication)
         {
-
 
             return clsApplication_DL.GetApplicationActivities(mFilterApplication);
         } 

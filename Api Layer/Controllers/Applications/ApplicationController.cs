@@ -14,7 +14,7 @@ namespace Api_Layer.Controllers.Applications
         [ProducesResponseType(StatusCodes.Status204NoContent)]
         [ProducesResponseType(StatusCodes.Status500InternalServerError)]
 
-        public ActionResult<ApplicationActivity> GetApplicationsActivity([FromQuery] MFilterApplicationActivity mFilterApplication)
+        public ActionResult<MApplicationActivity> GetApplicationsActivity([FromQuery] MFilterApplicationActivity mFilterApplication)
         {
 
             try 

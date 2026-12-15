@@ -17,7 +17,7 @@ namespace Api_Layer.Controllers.Employees
         [ProducesResponseType(StatusCodes.Status404NotFound)]
         [ProducesResponseType(StatusCodes.Status400BadRequest)]
 
-        public ActionResult<MEmployeeDirectory> EmployeeDirectory([FromQuery] MEmployeeDirectoryFilter filter)
+        public ActionResult<MEmployeeDirectory> EmployeeDirectory([FromQuery] MFilterEmployeeDirectory filter)
         {
 
             try

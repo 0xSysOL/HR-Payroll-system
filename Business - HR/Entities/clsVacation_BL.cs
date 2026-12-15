@@ -1,6 +1,8 @@
 ﻿using Business___HR.Utilities;
 using Data_Layer.Entities;
 using Models.DTOs;
+using Models.DTOs.DTO_Vacation;
+using Models.Filters;
 using static Business___HR.Utilities.clsUtilities;
 namespace Business___HR.Entities
 {
@@ -64,6 +66,16 @@ namespace Business___HR.Entities
 
         }
 
+        public static MVacationOverview? GetVacationOverview()
+        {
+            return clsVacation_DL.GetVacationOverview();
+
+        }
+
+        public static List<MEmployeeVacationRecord> GetEmployeeVacationRecord(MPagination pagination)
+        {
+            return clsVacation_DL.GetEmployeeVacationRecord(pagination);
+        }
 
     }
 

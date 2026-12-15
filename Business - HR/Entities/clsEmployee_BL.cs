@@ -136,7 +136,7 @@ namespace Business___HR.Entities
             return clsEmployee_DL.Delete(EmployeeID);
         }
 
-        public static List<MEmployeeDirectory>? EmployeeDirectory(MEmployeeDirectoryFilter filter) => clsEmployee_DL.EmployeeDirectory(filter);
+        public static List<MEmployeeDirectory>? EmployeeDirectory(MFilterEmployeeDirectory filter) => clsEmployee_DL.EmployeeDirectory(filter);
 
         public static List<MEmploymentDetails> EmploymentDetails(int EmployeeID)
         {
