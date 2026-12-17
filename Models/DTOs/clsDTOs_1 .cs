@@ -155,6 +155,9 @@
 
         [DbColumnAttribute("HireDate")]
         public DateTime? HireDate { get; set; }
+
+        [DbColumn("@WorkHoursID")]
+        public int WorkHoursID { get; set; }
     }
 
     public class MMonthly_Payroll
