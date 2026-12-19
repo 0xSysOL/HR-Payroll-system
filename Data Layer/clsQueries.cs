@@ -119,5 +119,11 @@ namespace Data_Layer
 
         }
 
+        public class clsQAttendance
+        {
+            public static string GetAttendanceRecords = "GetAttendanceRecords";
+            public static string GetCalculateAttendances = "CalculateAttendances";
+        }
+
     }
 }

@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Models.Filters;
+using System;
 using System.Collections.Generic;
 using System.Text;
 
@@ -12,11 +13,11 @@ namespace Models.DTOs.DTO_Attendance
             [DbColumn("AttendanceRecords")]
             public int AttendanceRecords { get; set; }
 
-            [DbColumn("CheckOutRecorded")]
+            [DbColumn("CheckOutsRecorded")]
             public int CheckOutRecorded { get; set; }
 
-            [DbColumn("CheckOutNotRecorded")]
-            public int CheckOutNotRecorded { get; set; }
+            [DbColumn("CheckOutsNotRecorded")]
+            public int CheckOutsNotRecorded { get; set; }
 
         }
 
@@ -26,19 +27,23 @@ namespace Models.DTOs.DTO_Attendance
             public DateTime AttendanceDate { get; set; }
 
             [DbColumn("CheckInTime")]
-            public TimeOnly CheckInTime { get; set; }
+            public TimeSpan CheckInTime { get; set; }
 
             [DbColumn("CheckOutTime")]
-            public TimeOnly? CheckOutTime { get; set; }
+            public TimeSpan? CheckOutTime { get; set; }
 
             [DbColumn("DatePeriod")]
-            public TimeOnly DatePeriod { get; set; }
+            public string DatePeriod { get; set; }
 
             [DbColumn("ScheduledShiftStart")]
-            public TimeOnly ScheduledShiftStart { get; set; }
+            public TimeSpan ScheduledShiftStart { get; set; }
 
             [DbColumn("ScheduledShiftEnd")]
-            public TimeOnly ScheduledShiftEnd { get; set; }
+            public TimeSpan ScheduledShiftEnd { get; set; }
+
+            [DbColumn("EmployeeID")]
+            public int EmployeeID { get; set; }
+
 
 
         }

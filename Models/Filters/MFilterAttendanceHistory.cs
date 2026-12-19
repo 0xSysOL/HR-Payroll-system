@@ -9,13 +9,13 @@ namespace Models.Filters
     {
 
         [DbColumn("ThisMonth")]
-        public DateOnly ThisMonth { get; set; }
+        public DateOnly? ThisMonth { get; set; }
 
         [DbColumn("FromDate")]
-        public DateOnly FromDate { get; set; }
+        public DateOnly? FromDate { get; set; }
 
         [DbColumn("ToDate")]
-        public DateOnly ToDate { get; set; }
+        public DateOnly? ToDate { get; set; }
 
 
 
