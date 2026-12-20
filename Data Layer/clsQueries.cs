@@ -105,6 +105,8 @@ namespace Data_Layer
         {
 
             public static string GetMonthlyPayroll = "GetMonthlyPayroll";
+            public static string GetPayrollRecords = "GetPayrollRecords";
+
 
         }
 
